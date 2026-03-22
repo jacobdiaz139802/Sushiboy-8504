@@ -37,117 +37,145 @@ export default function Home() {
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(to bottom, rgba(10,8,6,0.2) 0%, rgba(10,8,6,0.05) 35%, rgba(10,8,6,0.65) 75%, rgba(10,8,6,1) 100%)",
+              "linear-gradient(to bottom, rgba(10,8,6,0.25) 0%, rgba(10,8,6,0.05) 35%, rgba(10,8,6,0.6) 75%, rgba(10,8,6,1) 100%)",
           }}
         />
 
-        {/* Left vertical Japanese text column */}
+        {/* ── LEFT PANEL ── */}
         <div
-          className="absolute left-6 md:left-14 top-0 bottom-0 flex flex-col justify-center gap-8 opacity-25 pointer-events-none"
-          style={{ writingMode: "vertical-rl" }}
+          className="absolute left-0 top-0 bottom-0 hidden lg:flex flex-col items-center justify-center pointer-events-none"
+          style={{ width: "130px", background: "linear-gradient(to right, rgba(10,8,6,0.6), transparent)", borderRight: "1px solid rgba(201,147,58,0.12)" }}
         >
+          {/* Top ornament */}
+          <div style={{ writingMode: "vertical-rl", display: "flex", flexDirection: "column", alignItems: "center", gap: "28px" }}>
+            <span style={{ color: "var(--gold)", fontSize: "1.1rem", opacity: 0.5 }}>✦</span>
+            <div style={{ width: "1px", height: "60px", background: "linear-gradient(to bottom, transparent, var(--gold-dim))" }} />
+            {/* Main text block */}
+            <div style={{ display: "flex", flexDirection: "column", gap: "20px", alignItems: "center" }}>
+              <span style={{ fontFamily: "'Noto Serif JP', serif", color: "var(--gold)", fontSize: "1.5rem", letterSpacing: "0.55em", fontWeight: 400, opacity: 0.9 }}>
+                寿司坊や
+              </span>
+              <span style={{ fontFamily: "'Noto Serif JP', serif", color: "var(--text-muted)", fontSize: "0.85rem", letterSpacing: "0.5em", fontWeight: 300, opacity: 0.7 }}>
+                新鮮な食材
+              </span>
+              <span style={{ fontFamily: "'Noto Serif JP', serif", color: "var(--text-muted)", fontSize: "0.85rem", letterSpacing: "0.5em", fontWeight: 300, opacity: 0.7 }}>
+                職人の技
+              </span>
+              <span style={{ fontFamily: "'Noto Serif JP', serif", color: "var(--text-muted)", fontSize: "0.85rem", letterSpacing: "0.5em", fontWeight: 300, opacity: 0.7 }}>
+                本格的な味
+              </span>
+            </div>
+            <div style={{ width: "1px", height: "60px", background: "linear-gradient(to top, transparent, var(--gold-dim))" }} />
+            <span style={{ color: "var(--gold)", fontSize: "1.1rem", opacity: 0.5 }}>✦</span>
+          </div>
+          {/* Label at bottom */}
           <span
             style={{
-              fontFamily: "'Noto Serif JP', serif",
-              color: "var(--gold)",
-              fontSize: "1.4rem",
-              letterSpacing: "0.5em",
-              fontWeight: 300,
+              position: "absolute",
+              bottom: "40px",
+              fontFamily: "'Cinzel', serif",
+              color: "var(--gold-dim)",
+              fontSize: "0.55rem",
+              letterSpacing: "0.4em",
+              textTransform: "uppercase",
+              writingMode: "vertical-rl",
+              opacity: 0.6,
             }}
           >
-            寿司坊や
-          </span>
-          <span
-            style={{
-              fontFamily: "'Noto Serif JP', serif",
-              color: "var(--gold)",
-              fontSize: "1rem",
-              letterSpacing: "0.5em",
-              fontWeight: 300,
-            }}
-          >
-            日本料理
+            Garfield · New Jersey
           </span>
         </div>
 
-        {/* Right vertical Japanese text column */}
+        {/* ── RIGHT PANEL ── */}
         <div
-          className="absolute right-6 md:right-14 top-0 bottom-0 flex flex-col justify-center gap-8 opacity-25 pointer-events-none"
-          style={{ writingMode: "vertical-rl", textOrientation: "mixed" }}
+          className="absolute right-0 top-0 bottom-0 hidden lg:flex flex-col items-center justify-center pointer-events-none"
+          style={{ width: "130px", background: "linear-gradient(to left, rgba(10,8,6,0.6), transparent)", borderLeft: "1px solid rgba(201,147,58,0.12)" }}
         >
+          <div style={{ writingMode: "vertical-rl", display: "flex", flexDirection: "column", alignItems: "center", gap: "28px" }}>
+            <span style={{ color: "var(--gold)", fontSize: "1.1rem", opacity: 0.5 }}>✦</span>
+            <div style={{ width: "1px", height: "60px", background: "linear-gradient(to bottom, transparent, var(--gold-dim))" }} />
+            <div style={{ display: "flex", flexDirection: "column", gap: "20px", alignItems: "center" }}>
+              <span style={{ fontFamily: "'Noto Serif JP', serif", color: "var(--gold)", fontSize: "1.5rem", letterSpacing: "0.55em", fontWeight: 400, opacity: 0.9 }}>
+                日本料理
+              </span>
+              <span style={{ fontFamily: "'Noto Serif JP', serif", color: "var(--text-muted)", fontSize: "0.85rem", letterSpacing: "0.5em", fontWeight: 300, opacity: 0.7 }}>
+                こだわりの一皿
+              </span>
+              <span style={{ fontFamily: "'Noto Serif JP', serif", color: "var(--text-muted)", fontSize: "0.85rem", letterSpacing: "0.5em", fontWeight: 300, opacity: 0.7 }}>
+                伝統の味わい
+              </span>
+              <span style={{ fontFamily: "'Noto Serif JP', serif", color: "var(--text-muted)", fontSize: "0.85rem", letterSpacing: "0.5em", fontWeight: 300, opacity: 0.7 }}>
+                心を込めて
+              </span>
+            </div>
+            <div style={{ width: "1px", height: "60px", background: "linear-gradient(to top, transparent, var(--gold-dim))" }} />
+            <span style={{ color: "var(--gold)", fontSize: "1.1rem", opacity: 0.5 }}>✦</span>
+          </div>
           <span
             style={{
-              fontFamily: "'Noto Serif JP', serif",
-              color: "var(--gold)",
-              fontSize: "1.4rem",
-              letterSpacing: "0.5em",
-              fontWeight: 300,
+              position: "absolute",
+              bottom: "40px",
+              fontFamily: "'Cinzel', serif",
+              color: "var(--gold-dim)",
+              fontSize: "0.55rem",
+              letterSpacing: "0.4em",
+              textTransform: "uppercase",
+              writingMode: "vertical-rl",
+              opacity: 0.6,
             }}
           >
-            新鮮な食材
-          </span>
-          <span
-            style={{
-              fontFamily: "'Noto Serif JP', serif",
-              color: "var(--gold)",
-              fontSize: "1rem",
-              letterSpacing: "0.5em",
-              fontWeight: 300,
-            }}
-          >
-            本格的な味
+            Est. Sushi Boy · 寿司
           </span>
         </div>
 
         {/* Decorative top bar */}
         <div
-          className="absolute top-24 left-1/2 -translate-x-1/2 flex items-center gap-4 opacity-50 pointer-events-none"
-          style={{ width: "min(600px, 80vw)" }}
+          className="absolute top-28 left-1/2 -translate-x-1/2 flex items-center gap-4 opacity-40 pointer-events-none"
+          style={{ width: "min(500px, 60vw)" }}
         >
           <div className="flex-1 h-px" style={{ background: "linear-gradient(to right, transparent, var(--gold))" }} />
-          <span style={{ color: "var(--gold)", fontSize: "1.1rem" }}>✦</span>
+          <span style={{ color: "var(--gold)", fontSize: "0.9rem" }}>✦</span>
           <div className="flex-1 h-px" style={{ background: "linear-gradient(to left, transparent, var(--gold))" }} />
         </div>
 
         {/* Hero content */}
-        <div className="relative z-10 text-center px-6 max-w-5xl mx-auto">
-          {/* Japanese subtitle above */}
-          <div className="flex items-center justify-center gap-6 mb-5 opacity-0 animate-fade-in delay-100">
-            <span style={{ color: "var(--gold-dim)", fontSize: "0.7rem", fontFamily: "'Cinzel', serif", letterSpacing: "0.5em" }}>✦✦✦</span>
-            <p
-              className="text-sm tracking-[0.5em] uppercase"
-              style={{ color: "var(--gold)", fontFamily: "'Cinzel', serif" }}
-            >
+        <div className="relative z-10 text-center px-6 w-full max-w-3xl mx-auto" style={{ paddingTop: "80px" }}>
+
+          {/* Top label */}
+          <div className="flex items-center justify-center gap-5 mb-6 opacity-0 animate-fade-in delay-100">
+            <div className="h-px w-12 md:w-20" style={{ background: "linear-gradient(to right, transparent, var(--gold-dim))" }} />
+            <p className="text-xs tracking-[0.55em] uppercase" style={{ color: "var(--gold)", fontFamily: "'Cinzel', serif" }}>
               Authentic Japanese Cuisine
             </p>
-            <span style={{ color: "var(--gold-dim)", fontSize: "0.7rem", fontFamily: "'Cinzel', serif", letterSpacing: "0.5em" }}>✦✦✦</span>
+            <div className="h-px w-12 md:w-20" style={{ background: "linear-gradient(to left, transparent, var(--gold-dim))" }} />
           </div>
 
-          {/* Main title */}
+          {/* Main title — BIG and spread */}
           <h1
-            className="opacity-0 animate-fade-in-up delay-200 leading-none mb-3"
+            className="opacity-0 animate-fade-in-up delay-200 leading-none mb-4"
             style={{
               fontFamily: "'Cinzel', serif",
               color: "var(--text-primary)",
-              fontSize: "clamp(3rem, 7vw, 5.5rem)",
+              fontSize: "clamp(3.5rem, 9vw, 7.5rem)",
               fontWeight: 700,
-              textShadow: "0 0 100px rgba(201,147,58,0.4), 0 4px 40px rgba(0,0,0,0.8)",
-              letterSpacing: "0.04em",
+              textShadow: "0 0 120px rgba(201,147,58,0.45), 0 4px 40px rgba(0,0,0,0.9)",
+              letterSpacing: "0.12em",
+              wordSpacing: "0.3em",
             }}
           >
-            Sushi Boy
+            SUSHI BOY
           </h1>
 
           {/* Japanese name */}
           <div
-            className="opacity-0 animate-fade-in delay-300 mb-2"
+            className="opacity-0 animate-fade-in delay-300 mb-3"
             style={{
               fontFamily: "'Noto Serif JP', serif",
               color: "var(--gold)",
-              fontSize: "clamp(1.2rem, 3vw, 2rem)",
-              letterSpacing: "0.6em",
+              fontSize: "clamp(1.3rem, 3vw, 2.2rem)",
+              letterSpacing: "0.8em",
               fontWeight: 300,
-              textShadow: "0 0 30px rgba(201,147,58,0.5)",
+              textShadow: "0 0 40px rgba(201,147,58,0.6)",
             }}
           >
             寿司坊や
@@ -159,59 +187,60 @@ export default function Home() {
             style={{
               fontFamily: "'Cinzel', serif",
               color: "var(--text-muted)",
-              fontSize: "clamp(0.75rem, 1.5vw, 1rem)",
-              letterSpacing: "0.5em",
+              fontSize: "clamp(0.7rem, 1.2vw, 0.9rem)",
+              letterSpacing: "0.6em",
               textTransform: "uppercase",
             }}
           >
-            ── Japanese Restaurant ──
+            Japanese Restaurant · NJ
           </div>
 
-          {/* Decorative divider */}
-          <div className="flex items-center justify-center gap-4 mb-8 opacity-0 animate-fade-in delay-400">
-            <div className="h-px w-16 md:w-32" style={{ background: "linear-gradient(to right, transparent, var(--gold-dim))" }} />
-            <span style={{ color: "var(--gold)", fontSize: "1.2rem" }}>✦</span>
-            <div className="h-px w-16 md:w-32" style={{ background: "linear-gradient(to left, transparent, var(--gold-dim))" }} />
+          {/* Divider */}
+          <div className="flex items-center justify-center gap-4 mb-10 opacity-0 animate-fade-in delay-400">
+            <div className="h-px w-20 md:w-40" style={{ background: "linear-gradient(to right, transparent, var(--gold-dim))" }} />
+            <span style={{ color: "var(--gold)", fontSize: "1rem" }}>✦</span>
+            <div className="h-px w-20 md:w-40" style={{ background: "linear-gradient(to left, transparent, var(--gold-dim))" }} />
           </div>
 
           <p
-            className="text-xl md:text-2xl mb-12 opacity-0 animate-fade-in-up delay-500 max-w-2xl mx-auto"
+            className="mb-12 opacity-0 animate-fade-in-up delay-500 mx-auto"
             style={{
               fontFamily: "'Cormorant Garamond', serif",
               color: "var(--text-primary)",
               fontStyle: "italic",
-              lineHeight: 2,
-              fontSize: "clamp(1rem, 2.2vw, 1.4rem)",
+              lineHeight: 2.1,
+              fontSize: "clamp(1.05rem, 1.8vw, 1.35rem)",
+              maxWidth: "600px",
             }}
           >
             Where tradition meets artistry — every dish a journey through the flavors of Japan
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-5 justify-center opacity-0 animate-fade-in-up delay-600">
-            <Link href="/menu">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center opacity-0 animate-fade-in-up delay-600 px-4 sm:px-0">
+            <Link href="/menu" className="w-full sm:w-auto">
               <button
-                className="px-12 py-5 tracking-[0.25em] uppercase transition-all duration-300 hover:scale-105 hover:shadow-xl"
+                className="w-full sm:w-auto px-10 py-4 tracking-[0.2em] uppercase transition-all duration-300 hover:scale-105 hover:shadow-xl"
                 style={{
                   fontFamily: "'Cinzel', serif",
                   background: "var(--gold)",
                   color: "#0a0806",
                   fontWeight: 700,
-                  fontSize: "0.9rem",
-                  boxShadow: "0 0 30px rgba(201,147,58,0.25)",
+                  fontSize: "0.85rem",
+                  boxShadow: "0 0 30px rgba(201,147,58,0.3)",
                 }}
               >
                 View Menu · メニュー
               </button>
             </Link>
-            <a href="#about">
+            <a href="#about" className="w-full sm:w-auto">
               <button
-                className="px-12 py-5 tracking-[0.25em] uppercase transition-all duration-300 hover:scale-105"
+                className="w-full sm:w-auto px-10 py-4 tracking-[0.2em] uppercase transition-all duration-300 hover:scale-105"
                 style={{
                   fontFamily: "'Cinzel', serif",
                   border: "1px solid var(--gold)",
                   color: "var(--gold)",
                   background: "transparent",
-                  fontSize: "0.9rem",
+                  fontSize: "0.85rem",
                 }}
               >
                 Our Story · 物語
@@ -222,11 +251,11 @@ export default function Home() {
 
         {/* Bottom decorative bar */}
         <div
-          className="absolute bottom-24 left-1/2 -translate-x-1/2 flex items-center gap-4 opacity-40 pointer-events-none"
-          style={{ width: "min(600px, 80vw)" }}
+          className="absolute bottom-24 left-1/2 -translate-x-1/2 flex items-center gap-4 opacity-35 pointer-events-none"
+          style={{ width: "min(500px, 60vw)" }}
         >
           <div className="flex-1 h-px" style={{ background: "linear-gradient(to right, transparent, var(--gold))" }} />
-          <span style={{ color: "var(--gold)", fontSize: "1.1rem" }}>✦</span>
+          <span style={{ color: "var(--gold)", fontSize: "0.9rem" }}>✦</span>
           <div className="flex-1 h-px" style={{ background: "linear-gradient(to left, transparent, var(--gold))" }} />
         </div>
 
